@@ -1,23 +1,10 @@
-document.addEventListener("DOMContentLoaded", function() {
+document.getElementById("appointmentForm").addEventListener("submit", function (e) {
+  e.preventDefault();
 
-  const bookingForm = document.getElementById("bookingForm");
+  const name = document.getElementById("name").value;
+  const date = document.getElementById("date").value;
 
-  bookingForm.addEventListener("submit", function(event) {
-    event.preventDefault();
+  alert("Dhanyavad " + name + "! Tumchi appointment " + date + " sathi nondvli geli.");
 
-    const name = document.getElementById("name").value;
-    const destination = document.getElementById("destination").value;
-    const date = document.getElementById("travelDate").value;
-
-    const message = document.getElementById("bookingMessage");
-
-    message.textContent =
-      "Thank you, " + name +
-      "! Your travel enquiry for " + destination +
-      " on " + date +
-      " has been submitted successfully.";
-
-    bookingForm.reset();
-  });
-
+  this.reset();
 });
